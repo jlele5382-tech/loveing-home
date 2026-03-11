@@ -1,0 +1,52 @@
+.contact-section{
+
+text-align:center;
+padding:40px;
+
+}
+
+.contact-form{
+
+width:100%;
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+padding:12px;
+font-size:16px;
+border:1px solid #ccc;
+border-radius:6px;
+
+}
+
+.contact-form textarea{
+
+height:120px;
+resize:none;
+
+}
+
+.contact-form button{
+
+background:#1e73be;
+color:white;
+border:none;
+padding:12px;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+
+}
+
+.contact-form button:hover{
+
+background:#155a94;
+
+}
